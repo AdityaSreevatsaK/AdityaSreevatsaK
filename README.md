@@ -1,7 +1,13 @@
 <h1 align="center">Aditya Sreevatsa K</h1>
-<p align="center" style="background-color:#000000;">
-  <img src="documents/Aditya Sreevatsa K.svg" 
-  alt="Senior AI Engineer | Agentic Systems &amp; AI Architecture"/>
+<p align="center">
+  <img src="documents/Aditya Sreevatsa K.svg" alt="Aditya Sreevatsa K | Senior AI Engineer | Agentic Systems and AI Architecture" width="854" />
+</p>
+<p align="center">
+  <strong>Senior AI Engineer</strong> building agentic systems, developer tooling and reliable AI-powered applications.
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/adityasreevatsak/">LinkedIn</a> ·
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AAdityaSreevatsaK+is%3Apublic+-user%3AAdityaSreevatsaK">Public upstream contributions</a>
 </p>
 
 ---
@@ -11,7 +17,7 @@
 | Project | What it demonstrates |
 | :-- | :-- |
 | 🧩 [Agentic Engineering Toolkit](https://github.com/AdityaSreevatsaK/agentic-engineering-toolkit) | Local-first scaffolding for LangGraph, AWS Strands and LlamaIndex agents, with starter APIs and offline tests |
-| 🧪 [Agent Engineering Accelerator](https://github.com/AdityaSreevatsaK/agent-engineering-accelerator) | Agent evaluation, regression checks and tracing; development candidate on the dev branch |
+| 🧪 [Agent Engineering Accelerator](https://github.com/AdityaSreevatsaK/agent-engineering-accelerator/tree/dev) | Agent evaluation, regression checks and tracing; development candidate on the dev branch, not a production release |
 | 🔎 [RAG Foundry](https://github.com/AdityaSreevatsaK/RAG-Foundry) | Experimental text, PDF and conversational RAG using FAISS, LangChain and Ollama |
 | 📚 [Taiyou's Personal Library](https://github.com/AdityaSreevatsaK/Taiyous-Personal-Library) | Offline-capable EPUB reader built with React, TypeScript and private Hugging Face storage |
 | 🗂️ [Taiyou's Manga Library](https://github.com/AdityaSreevatsaK/Taiyous-Manga-Library) | Chapter-based manga reader with Cloudflare Pages, owner-only access and private media delivery |
@@ -23,10 +29,10 @@
 
 ---
 
-## 📌 Highlights
+## 📌 Engineering Focus
 
 * 🎯 **AI engineering and solution architecture:** agentic workflows, tool orchestration, retrieval systems and Python APIs, with emphasis on reliable integration rather than model demos alone.
-* 🧰 **Reusable developer tooling:** local-first agent project scaffolding, evaluation workflows, regression checks and CI that do not require paid inference.
+* 🧰 **Reusable developer tooling:** local-first agent project scaffolding, evaluation workflows, regression checks and offline CI without paid inference.
 * 🌐 **End-to-end product engineering:** browser applications, authentication boundaries, private storage integrations and independently deployed services.
 * 🤝 **Open-source contributions:** fixes, tests and documentation in external Python projects, including [Wheelgap](https://github.com/wheelgap/wheelgap) and the [pytest ecosystem](https://github.com/pytest-dev). [Upstream pull requests](https://github.com/pulls?q=is%3Apr+author%3AAdityaSreevatsaK+is%3Apublic+-user%3AAdityaSreevatsaK).
 
@@ -43,11 +49,18 @@
 
 ## 🛠️ Tools & Technologies
 
-<img src="documents/ToolsAndTechnologies.png" width="100%"/>
+| Focus | Selected tools |
+| :-- | :-- |
+| Agent engineering | LangGraph, AWS Strands, LlamaIndex, Inspect AI |
+| Languages and APIs | Python, TypeScript, FastAPI |
+| Testing and delivery | pytest, GitHub Actions, Docker, OpenTelemetry |
+| Data and ML | Hugging Face, FAISS, PyTorch, scikit-learn |
+
+A selected working stack, rather than a catalogue of every technology encountered.
 
 ---
 
-## 🧪 Research & Innovation
+## 🧪 Research & Prototypes
 
 * 📄 **Agent project scaffolding:** [AET](https://github.com/AdityaSreevatsaK/agentic-engineering-toolkit) generates mock-first starter projects across agent frameworks; production certification and multi-team adoption are not claimed.
 * 🧪 **Agent evaluation:** [AEA](https://github.com/AdityaSreevatsaK/agent-engineering-accelerator/tree/dev) explores repeatable assessments, baselines and tracing for LangGraph and Strands. Its release candidate remains under development.
@@ -56,44 +69,10 @@
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Activity
 
-<div align="center">
-    <table>
-        <tr>
-            <td>
-                <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdityaSreevatsaK&theme=dracula"
-                    alt="GitHub profile details" 
-                    width="600" 
-                    height="200"
-                    align="left"/>
-            </td>
-            <td>
-                <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AdityaSreevatsaK&theme=dracula&utcOffset=5.5"
-                    alt="Commit Time Chart"
-                    width="400"
-                    height="200"
-                    align="right"/>
-            </td>
-        </tr>
-    </table>
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdityaSreevatsaK&amp;theme=dracula" alt="GitHub activity summary generated by a third-party service" width="680" />
+</p>
 
----
-
-[//]: # (## 🌐 Find Me Here)
-[//]: # ( )
-[//]: # (<p align="left" style="display: flex; gap: 10px;">)
-[//]: # (    <a href="https://adityasreevatsak-mle.netlify.app/" target="_blank">)
-[//]: # (        <button style="background-color: #000; color: white; border: none; padding: 2px 2px; border-radius: 3px; display: flex; align-items: center; font-size: 12px;">)
-[//]: # (            <img src="documents/ASK.svg" alt="icon" width="15" height="15" style="margin-right: 8px;">)
-[//]: # (            Live Portfolio)
-[//]: # (        </button>)
-[//]: # (    </a>)
-[//]: # (    <a href="https://www.linkedin.com/in/adityasreevatsak/">)
-[//]: # (        <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin" />)
-[//]: # (    </a>)
-[//]: # (    <a href="https://github.com/AdityaSreevatsaK">)
-[//]: # (        <img src="https://img.shields.io/badge/-GitHub-black?style=flat&logo=github" />)
-[//]: # (    </a>)
-[//]: # (</p>)
+<sub>GitHub activity is a third-party visual summary, not a measure of engineering quality.</sub>

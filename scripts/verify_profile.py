@@ -47,6 +47,15 @@ def verify() -> None:
             assert (ROOT / path).is_file(), f"Missing image: {src}"
     assert not re.search(r"<img\b(?![^>]*\balt=)[^>]*>", readme, re.S)
 
+    # Pin the approved animated image bytes to prevent silent substitutions.
+    import hashlib
+    animation = ROOT / "documents" / "cyberpunk-rainy-platform.gif"
+    assert animation.is_file(), "Selected animated banner missing"
+    assert animation.stat().st_size == 677967, "Selected GIF size changed"
+    assert hashlib.sha256(animation.read_bytes()).hexdigest() == (
+        "9c9ae0776eeac904ad5b25d74ce19446b6a7f0bdb50cc2dff0a9b8c6aadbd399"
+    ), "Selected GIF bytes have changed"
+
     banner = (ROOT / "documents" / "Aditya Sreevatsa K.svg").read_text(encoding="utf-8")
     assert "Senior AI Engineer" in banner and "prefers-reduced-motion" in banner
     generator = (ROOT / "documents" / "Aditya Sreevatsa K.txt").read_text(encoding="utf-8")

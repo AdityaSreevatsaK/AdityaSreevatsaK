@@ -1,6 +1,5 @@
-<h1 align="center">Aditya Sreevatsa K</h1>
 <p align="center">
-  <img src="documents/Aditya Sreevatsa K.svg" alt="Aditya Sreevatsa K | Senior AI Engineer | Agentic Systems and AI Architecture" width="854" />
+  <img src="documents/cyberpunk-rainy-platform.gif" alt="Animated pixel-art cyberpunk railway platform at night: Aditya Sreevatsa K, with a moving train, city lights and rain" width="854" />
 </p>
 <p align="center">
   <strong>Senior AI Engineer</strong> building agentic systems, developer tooling and reliable AI-powered applications.

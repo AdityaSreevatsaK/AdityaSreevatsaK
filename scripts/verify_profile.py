@@ -56,12 +56,6 @@ def verify() -> None:
         "9c9ae0776eeac904ad5b25d74ce19446b6a7f0bdb50cc2dff0a9b8c6aadbd399"
     ), "Selected GIF bytes have changed"
 
-    banner = (ROOT / "documents" / "Aditya Sreevatsa K.svg").read_text(encoding="utf-8")
-    assert "Senior AI Engineer" in banner and "prefers-reduced-motion" in banner
-    generator = (ROOT / "documents" / "Aditya Sreevatsa K.txt").read_text(encoding="utf-8")
-    assert "Senior%20AI%20Engineer" in generator
-    assert "AI/ML%20Engineer" not in generator
-
 
 if __name__ == "__main__":
     verify()

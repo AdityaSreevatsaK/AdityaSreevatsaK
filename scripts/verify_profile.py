@@ -1,10 +1,64 @@
 """Read-only, offline validation of the public profile content and assets."""
 
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
+COMET_BASE = (
+    "https://raw.githubusercontent.com/AdityaSreevatsaK/GitHub-Constellation/"
+    "master/assets/real/AdityaSreevatsaK/"
+)
+REMOTE_IMAGES = {
+    COMET_BASE + "comet-night.gif",
+    COMET_BASE + "comet-paper.gif",
+    COMET_BASE + "comet-night-still.svg",
+    COMET_BASE + "comet-paper-still.svg",
+}
+
+
+class TagCollector(HTMLParser):
+    """Collect start tags; names are lowercased and any quoting is accepted."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.tags: list[tuple[str, list[tuple[str, str | None]]]] = []
+
+    def handle_starttag(self, tag, attrs) -> None:
+        self.tags.append((tag, attrs))
+
+
+def verify_images(readme: str) -> None:
+    collector = TagCollector()
+    collector.feed(readme)
+    collector.close()
+    images = [dict(attrs) for tag, attrs in collector.tags if tag == "img"]
+    assert len(images) == 2, f"Expected two images, found {len(images)}"
+    for image in images:
+        assert image.get("src"), "Image without src"
+        assert image.get("alt"), f"Image without alt text: {image['src']}"
+
+    # Comments and raw-text elements can hide tags from the parser.
+    parsed = [tag for tag, _ in collector.tags if tag in ("img", "source")]
+    raw = re.findall(r"<(?:img|source)\b", readme, re.I)
+    assert len(parsed) == len(raw), "Image markup hidden from the parser"
+    assert "![" not in readme, "Markdown images bypass the image checks"
+
+    remote = set()
+    for _, attrs in collector.tags:
+        for name, value in attrs:
+            if name not in ("src", "srcset"):
+                continue
+            if value in REMOTE_IMAGES:
+                remote.add(value)
+                continue
+            assert name == "src" and value, f"Unapproved srcset: {value}"
+            # Anything not approved above must be a local file, so other URLs fail.
+            path = Path(unquote(value))
+            assert not path.is_absolute() and ".." not in path.parts, value
+            assert (ROOT / path).is_file(), f"Unapproved or missing image: {value}"
+    assert remote == REMOTE_IMAGES, f"Missing: {REMOTE_IMAGES - remote}"
 
 
 def verify() -> None:
@@ -34,18 +88,7 @@ def verify() -> None:
         assert urlparse(link).scheme == "https", link
         assert urlparse(link).hostname == "github.com", link
 
-    images = re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', readme)
-    assert len(images) == 2
-    for src in images:
-        if src.startswith("https://"):
-            assert urlparse(src.replace("&amp;", "&")).hostname == (
-                "github-profile-summary-cards.vercel.app"
-            )
-        else:
-            path = Path(unquote(src))
-            assert not path.is_absolute() and ".." not in path.parts
-            assert (ROOT / path).is_file(), f"Missing image: {src}"
-    assert not re.search(r"<img\b(?![^>]*\balt=)[^>]*>", readme, re.S)
+    verify_images(readme)
 
     # Pin the approved animated image bytes to prevent silent substitutions.
     import hashlib

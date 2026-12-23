@@ -74,8 +74,8 @@ A selected working stack, rather than a catalogue of every technology encountere
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="https://raw.githubusercontent.com/AdityaSreevatsaK/GitHub-Constellation/master/assets/real/AdityaSreevatsaK/comet-night-still.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/AdityaSreevatsaK/GitHub-Constellation/master/assets/real/AdityaSreevatsaK/comet-paper-still.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdityaSreevatsaK/GitHub-Constellation/master/assets/real/AdityaSreevatsaK/comet-night.gif" />
-    <img src="https://raw.githubusercontent.com/AdityaSreevatsaK/GitHub-Constellation/master/assets/real/AdityaSreevatsaK/comet-paper.gif" alt="Comet Streaks: Aditya Sreevatsa K's GitHub contribution calendar for the past year, drawn as comet streaks" width="720" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdityaSreevatsaK/GitHub-Constellation/master/assets/real/AdityaSreevatsaK/comet-night-animated.svg" />
+    <img src="https://raw.githubusercontent.com/AdityaSreevatsaK/GitHub-Constellation/master/assets/real/AdityaSreevatsaK/comet-paper-animated.svg" alt="Comet Streaks: Aditya Sreevatsa K's GitHub contribution calendar for the past year, drawn as comet streaks" width="100%" />
   </picture>
 </p>
 <p align="center">

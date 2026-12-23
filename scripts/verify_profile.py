@@ -11,8 +11,8 @@ COMET_BASE = (
     "master/assets/real/AdityaSreevatsaK/"
 )
 REMOTE_IMAGES = {
-    COMET_BASE + "comet-night.gif",
-    COMET_BASE + "comet-paper.gif",
+    COMET_BASE + "comet-night-animated.svg",
+    COMET_BASE + "comet-paper-animated.svg",
     COMET_BASE + "comet-night-still.svg",
     COMET_BASE + "comet-paper-still.svg",
 }

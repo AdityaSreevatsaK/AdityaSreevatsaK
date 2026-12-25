@@ -15,7 +15,7 @@
 
 | Project | What it demonstrates |
 | :-- | :-- |
-| 🧩 [Agentic Engineering Toolkit](https://github.com/AdityaSreevatsaK/agentic-engineering-toolkit) | Local-first scaffolding for LangGraph, AWS Strands and LlamaIndex agents, with starter APIs and offline tests |
+| 🧩 [Agent Project Builder](https://github.com/AdityaSreevatsaK/agent-project-builder) | Local-first scaffolding for LangGraph, AWS Strands and LlamaIndex agents, with starter APIs and offline tests |
 | 🧪 [Agent Engineering Accelerator](https://github.com/AdityaSreevatsaK/agent-engineering-accelerator/tree/dev) | Agent evaluation, regression checks and tracing; development candidate on the dev branch, not a production release |
 | 🔎 [RAG Foundry](https://github.com/AdityaSreevatsaK/RAG-Foundry) | Experimental text, PDF and conversational RAG using FAISS, LangChain and Ollama |
 | 📚 [Taiyou's Personal Library](https://github.com/AdityaSreevatsaK/Taiyous-Personal-Library) | Offline-capable EPUB reader built with React, TypeScript and private Hugging Face storage |
@@ -61,7 +61,7 @@ A selected working stack, rather than a catalogue of every technology encountere
 
 ## 🧪 Research & Prototypes
 
-* 📄 **Agent project scaffolding:** [AET](https://github.com/AdityaSreevatsaK/agentic-engineering-toolkit) generates mock-first starter projects across agent frameworks; production certification and multi-team adoption are not claimed.
+* 📄 **Agent project scaffolding:** [Agent Project Builder](https://github.com/AdityaSreevatsaK/agent-project-builder) generates mock-first starter projects across agent frameworks; production certification and multi-team adoption are not claimed.
 * 🧪 **Agent evaluation:** [AEA](https://github.com/AdityaSreevatsaK/agent-engineering-accelerator/tree/dev) explores repeatable assessments, baselines and tracing for LangGraph and Strands. Its release candidate remains under development.
 * 📈 **Applied AI prototypes:** [AlphaAgent](https://github.com/AdityaSreevatsaK/AlphaAgent) explores local financial-document retrieval and market data; [SmartFlow](https://github.com/AdityaSreevatsaK/SmartFlow) simulates bike-sharing redistribution using reinforcement learning.
 * 🔧 **Engineering experiments:** local-first workflows, reusable components, secure private-data boundaries and ways to turn one-off prototypes into testable, maintainable systems.
